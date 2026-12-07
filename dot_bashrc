@@ -71,6 +71,7 @@ alias sync-mods="rsync -av --delete ~/.var/app/org.prismlauncher.PrismLauncher/d
 alias sync-packs="rsync -av --delete ~/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/instances/Server/minecraft/datapacks/ core@chud:mc/smp/datapacks"
 alias gen-latex="cp -r $HOME/.config/template.tex ./report.tex;touch refs.bib"
 alias lspell="aspell -t check"
+alias fix-git="gh auth setup-git"
 
 if command -v mise &> /dev/null; then
   eval "$(mise activate bash)"
