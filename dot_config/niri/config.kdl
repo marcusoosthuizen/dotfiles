@@ -71,6 +71,8 @@ window-rule {
 window-rule {
    match app-id="dev.noctalia.Noctalia"
    match app-id="imv"
+   match app-id="com.github.finefindus.eyedropper"
+   match app-id="raycaster"
    match title="Friends List"
    open-floating true
    default-column-width { }
@@ -84,11 +86,11 @@ window-rule {
    default-column-width { proportion 0.5; }
    default-window-height { proportion 0.5; }
 }
-
 window-rule {
-   match app-id="zoom"
-   match app-id="raycaster"
+   match title="Little Zen"
    open-floating true
+   default-column-width { proportion 0.7; }
+   default-window-height { proportion 0.7; }
 }
 
 // Half Sized Windows //
