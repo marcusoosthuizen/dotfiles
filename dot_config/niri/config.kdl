@@ -97,6 +97,7 @@ window-rule {
 window-rule {
    match app-id="foot"
    match app-id="org.gnome.Nautilus"
+   match app-id="dev.noctalia.luciole"
    match app-id="page.codeberg.libre_menu_editor.LibreMenuEditor"
    match app-id="org.prismlauncher.PrismLauncher"
    default-column-width { proportion 0.5; }

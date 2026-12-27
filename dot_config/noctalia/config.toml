@@ -187,7 +187,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "foot", "gtk3", "gtk4", "kcolorscheme", "niri", "qt", "starship" ]
+    builtin_ids = [ "foot", "gtk3", "gtk4", "kcolorscheme", "luciole", "niri", "qt", "starship" ]
     community_ids = [
         "feishin",
         "zen-browser",
@@ -253,3 +253,7 @@ inactive_pill_size = 1.6000000000000001
 occupied_color = "outline_variant"
 pill_scale = 0.75
 show_labels = false
+
+[theme.templates.user.obsidian_extra]
+input_path  = "obsidian/obsidian.css"
+output_path = "/var/home/marcus/Vault/.obsidian/snippets/noctalia.css"
