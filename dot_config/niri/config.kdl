@@ -125,7 +125,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     Mod+Return { spawn "foot"; }
-    Mod+E { spawn-sh "nautilus -w"; }
+    Mod+E { spawn "luciole"; }
     Mod+G { spawn "steam"; }
     Mod+Z { spawn "zen-browser"; }
     Mod+Shift+Z { spawn "zed"; }
